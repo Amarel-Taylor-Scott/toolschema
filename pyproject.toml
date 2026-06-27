@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolschema"
+version = "0.1.0"
+description = "Turn a Python function into an OpenAI/Anthropic function-calling JSON schema — and dispatch a validated tool call back to it. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["llm", "tools", "function-calling", "json-schema", "openai", "anthropic", "agents"]
+dependencies = []
+
+[project.scripts]
+toolschema = "toolschema.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["toolschema"]
