@@ -1,0 +1,29 @@
+[
+  {
+    "inputs": {
+      "docstring": "Look up the current weather.\n\nArgs:\n    city: The city to look up.\n    units: Either \"celsius\" or \"fahrenheit\".\n"
+    },
+    "parameters": {},
+    "expect": {
+      "summary": "Look up the current weather.",
+      "params": {
+        "city": "The city to look up.",
+        "units": "Either \"celsius\" or \"fahrenheit\"."
+      }
+    }
+  },
+  {
+    "inputs": {
+      "docstring": "Resize an image to the given box.\n\n:param width: Target width in pixels.\n:param height: Target height in pixels.\n:param keep_aspect: Preserve the aspect ratio.\n"
+    },
+    "parameters": {},
+    "expect": {
+      "summary": "Resize an image to the given box.",
+      "params": {
+        "width": "Target width in pixels.",
+        "height": "Target height in pixels.",
+        "keep_aspect": "Preserve the aspect ratio."
+      }
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "inputs": {
+      "arguments": {
+        "city": "Paris"
+      },
+      "source": "\ndef get_weather(city: str, units: str = \"celsius\") -> dict:\n    \"\"\"Look up the current weather.\n\n    Args:\n        city: The city to look up.\n        units: Either \"celsius\" or \"fahrenheit\".\n    \"\"\"\n    return {}\n"
+    },
+    "parameters": {},
+    "expect": {
+      "city": "Paris"
+    }
+  },
+  {
+    "inputs": {
+      "arguments": {
+        "email": "ada@example.com",
+        "user_id": "42"
+      },
+      "source": "\nfrom typing import List, Literal, Optional\n\ndef search_docs(query: str, tags: List[str], limit: int = 5) -> list:\n    \"\"\"Search the documentation index.\n\n    Args:\n        query: Free-text search query.\n        tags: Restrict results to these tags.\n        limit: Maximum number of hits.\n    \"\"\"\n    return []\n\ndef set_mode(mode: Literal[\"fast\", \"thorough\"], dry_run: bool = False) -> str:\n    \"\"\"Switch the pipeline mode.\n\n    Args:\n        mode: Which profile to run.\n        dry_run: Plan only, change nothing.\n    \"\"\"\n    return mode\n\ndef lookup_user(user_id: int, email: Optional[str] = None) -> dict:\n    \"\"\"Fetch one user record by id (or email as a fallback).\"\"\"\n    return {}\n"
+    },
+    "parameters": {
+      "function_name": "lookup_user"
+    },
+    "expect": {
+      "user_id": 42,
+      "email": "ada@example.com"
+    }
+  }
+]
